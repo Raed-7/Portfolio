@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Raed Alshammari</title>
-  <meta name="description" content="CS & AI Engineer — University of Leeds">
+  <meta name="description" content="Raed Alshammari, AI engineer: NLP, deep learning, computer vision and robotics. University of Leeds graduate.">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,6 @@
   <!-- Styles -->
   <link rel="stylesheet" href="css/style.css">
 
-  <!-- Logos (base64 data — must load before body so imgs can be set) -->
-  <script src="assets/logos.js"></script>
 </head>
 <body>
 
@@ -40,12 +38,12 @@
   <section id="hero">
     <canvas id="cv"></canvas>
     <div class="hi">
-      <p class="eyebrow">CS &amp; AI &middot; University of Leeds &middot; 3.5 GPA</p>
+      <p class="eyebrow">CS with AI &middot; University of Leeds &middot; Class of 2026</p>
       <h1 class="hname">
         <span class="glitch" data-text="RAED">RAED</span>
         <b class="glitch" data-text="ALSHAMMARI">ALSHAMMARI</b>
       </h1>
-      <p class="sub">Full-Stack &amp; <span>Machine Learning</span> Engineer</p>
+      <p class="sub">AI Engineer &middot; <span>NLP &amp; Deep Learning</span></p>
       <div class="cta">
         <a href="#projects" class="btn btng"><span>See My Work</span></a>
         <a href="#contact" class="btn btno">Say Hello</a>
@@ -75,9 +73,9 @@
             <div class="funcursor">&#x2588;</div>
           </div>
           <div class="srow">
-            <div class="stat"><big>3.5</big><small>GPA / 4.0</small></div>
+            <div class="stat"><big>1st</big><small>Dissertation</small></div>
             <div class="stat"><big>100+</big><small>Volunteers Led</small></div>
-            <div class="stat"><big>97%</big><small>Top Score</small></div>
+            <div class="stat"><big>0.98</big><small>Macro-F1 (EN)</small></div>
           </div>
         </div>
 
@@ -87,13 +85,14 @@
           <h2 class="stitle" style="margin-bottom:1.5rem">
             I build things<br>that are <em style="color:var(--gold);font-style:normal">intelligent.</em>
           </h2>
-          <p>Final-year CS with AI student at Leeds. My dissertation digs into fake review detection across English and Arabic using ML - territory most researchers haven&rsquo;t touched yet.</p>
+          <p>CS with AI graduate from Leeds. My First Class dissertation compared classical models and fine-tuned transformers for spotting fake reviews in English and Arabic, and I shipped the best models as a live web app.</p>
+          <p>Since then I&rsquo;ve built PolicyPilot, a bilingual RAG assistant with citations and an evaluation suite, and I&rsquo;m working through the SDAIA x NVIDIA deep learning track.</p>
           <p>Outside the IDE, I&rsquo;ve led teams, run events for hundreds of students, and helped build community from the ground up.</p>
           <div class="chips">
             <span class="chip">Python</span>
-            <span class="chip">Java</span>
+            <span class="chip">Transformers</span>
             <span class="chip">NLP</span>
-            <span class="chip">Flask</span>
+            <span class="chip">PyTorch</span>
             <span class="chip">ML</span>
             <span class="chip">Leadership</span>
             <span class="chip">Arabic &middot; English</span>
@@ -126,16 +125,16 @@
           <span class="skico">&#x1F9E0;</span>
           <h3>AI &amp; ML</h3>
           <div class="pills">
-            <span class="pill">ML Modelling</span><span class="pill">NLP</span>
-            <span class="pill">LLMs</span><span class="pill">Data Analysis</span>
+            <span class="pill">NLP</span><span class="pill">RAG</span><span class="pill">Transformers</span>
+            <span class="pill">PyTorch</span><span class="pill">Computer Vision</span><span class="pill">scikit-learn</span>
           </div>
         </div>
         <div class="sk rev">
           <span class="skico">&#x1F6E0;</span>
           <h3>Frameworks</h3>
           <div class="pills">
-            <span class="pill">Flask</span><span class="pill">SQLAlchemy</span>
-            <span class="pill">Qt6</span><span class="pill">Git</span><span class="pill">Agile</span>
+            <span class="pill">FastAPI</span><span class="pill">Flask</span><span class="pill">ChromaDB</span>
+            <span class="pill">ROS 2</span><span class="pill">Docker</span><span class="pill">Git</span>
           </div>
         </div>
         <div class="sk rev">
@@ -179,60 +178,76 @@
 
         <div class="pc rev" data-tilt>
           <div class="pcglow"></div>
-          <div class="pcbadge">97</div>
+          <div class="pcbadge">95</div>
           <div class="pcnum">01</div>
-          <h3>Voting System</h3>
-          <p>Client-server app handling 1,000+ concurrent votes. Secure auth pipeline, near-perfect accuracy under load.</p>
-          <div class="pctags"><span>Java</span><span>Client-Server</span><span>Auth</span></div>
-          <div class="pcbar"><div class="pcfill" data-pct="0.97"></div></div>
-          <div class="pcscore">97% &middot; Leeds</div>
+          <h3>PolicyPilot</h3>
+          <p>RAG assistant for company policy questions in English and Arabic. Hybrid search, page-level citations, and a sentence-level evidence gate that refuses when the documents don&rsquo;t cover the question.</p>
+          <div class="pctags"><span>Python</span><span>RAG</span><span>FastAPI</span><span>ChromaDB</span><span>Arabic NLP</span></div>
+          <div class="pcbar"><div class="pcfill" data-pct="0.95"></div></div>
+          <div class="pcscore">Recall@1 95% &middot; MRR 0.969</div>
+          <div class="pclinks"><a href="https://github.com/Raed-7/policypilot" target="_blank" rel="noopener">GitHub</a></div>
         </div>
 
         <div class="pc rev" data-tilt>
           <div class="pcglow"></div>
-          <div class="pcbadge">85</div>
+          <div class="pcbadge">98</div>
           <div class="pcnum">02</div>
-          <h3>GPS Track Analyser</h3>
-          <p>Processes 10,000+ data points with 98% computational efficiency. Algorithmic heavy-lifting in pure Java.</p>
-          <div class="pctags"><span>Java</span><span>Algorithms</span><span>Data Structures</span></div>
-          <div class="pcbar"><div class="pcfill" data-pct="0.85"></div></div>
-          <div class="pcscore">85% &middot; Leeds</div>
+          <div class="ribbon">&#x1F3C6; First Class Dissertation</div>
+          <h3>Fake Review Detection</h3>
+          <p>Classifies product reviews as real or fake in English and Arabic. Fine-tuned DistilBERT and CamelBERT, served as a FastAPI web app.</p>
+          <div class="pctags"><span>Python</span><span>Transformers</span><span>DistilBERT</span><span>CamelBERT</span><span>FastAPI</span></div>
+          <div class="pcbar"><div class="pcfill" data-pct="0.98"></div></div>
+          <div class="pcscore">Macro-F1 0.98 EN &middot; 0.86 AR</div>
+          <div class="pclinks"><a href="https://fake-review-detector-eajs.onrender.com" target="_blank" rel="noopener">Live demo</a> &middot; <a href="https://github.com/Raed-7/App-Fake-Review-Detection" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+
+        <div class="pc rev" data-tilt>
+          <div class="pcglow"></div>
+          <div class="pcbadge">ROS</div>
+          <div class="pcnum">03</div>
+          <h3>Autonomous Patrol Robot</h3>
+          <p>TurtleBot3 in Gazebo that patrols with Nav2, finds red, green and blue boxes with OpenCV colour masks, and stops about 1 m from the blue one.</p>
+          <div class="pctags"><span>ROS 2</span><span>Nav2</span><span>OpenCV</span><span>Gazebo</span><span>Python</span></div>
+          <div class="pcbar"><div class="pcfill" data-pct="1"></div></div>
+          <div class="pcscore">Simulation &middot; video demo</div>
+          <div class="pclinks"><a href="https://youtu.be/MQVjmoShTaI" target="_blank" rel="noopener">Video</a> &middot; <a href="https://github.com/Raed-7/ros2_project_sc23r2a" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+
+        <div class="pc rev" data-tilt>
+          <div class="pcglow"></div>
+          <div class="pcbadge">95</div>
+          <div class="pcnum">04</div>
+          <h3>Fashion-MNIST Classifiers</h3>
+          <p>Two convolutional networks trained from scratch in PyTorch: a 3-block CNN with random erasing and test-time augmentation, and a VGG-style net.</p>
+          <div class="pctags"><span>PyTorch</span><span>CNN</span><span>Computer Vision</span></div>
+          <div class="pcbar"><div class="pcfill" data-pct="0.9533"></div></div>
+          <div class="pcscore">95.33% test accuracy</div>
+          <div class="pclinks"><a href="https://github.com/Raed-7/fashion-mnist-cnn-vgg" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+
+        <div class="pc rev" data-tilt>
+          <div class="pcglow"></div>
+          <div class="pcbadge">.137</div>
+          <div class="pcnum">05</div>
+          <h3>Store Sales Forecasting</h3>
+          <p>2-layer LSTM in PyTorch forecasting total daily sales for an Ecuadorian grocery chain from 3M rows of Kaggle data, with a strict date-based split.</p>
+          <div class="pctags"><span>PyTorch</span><span>LSTM</span><span>Time Series</span></div>
+          <div class="pcbar"><div class="pcfill" data-pct="1"></div></div>
+          <div class="pcscore">RMSLE 0.137</div>
+          <div class="pclinks"><a href="https://github.com/Raed-7/store-sales-lstm-forecasting" target="_blank" rel="noopener">GitHub</a></div>
         </div>
 
         <div class="pc rev" data-tilt>
           <div class="pcglow"></div>
           <div class="pcbadge">79</div>
-          <div class="pcnum">03</div>
+          <div class="pcnum">06</div>
           <div class="ribbon">&#x1F3C6; Top Project &middot; 350+ Submissions</div>
           <h3>Water Quality Monitor</h3>
           <p>Qt6 dashboard streaming from 12 live sensors. Intuitive UX that cut user onboarding time by 30%.</p>
           <div class="pctags"><span>C++</span><span>Qt6</span><span>UI/UX</span></div>
           <div class="pcbar"><div class="pcfill" data-pct="0.79"></div></div>
           <div class="pcscore">79% &middot; Leeds</div>
-        </div>
-
-        <div class="pc rev" data-tilt>
-          <div class="pcglow"></div>
-          <div class="pcbadge">78</div>
-          <div class="pcnum">04</div>
-          <h3>E-Commerce Platform</h3>
-          <p>Flask web app, 500+ products, sub-1.2s load. Built end-to-end: schema, auth, full product flow.</p>
-          <div class="pctags"><span>Python</span><span>Flask</span><span>SQLAlchemy</span></div>
-          <div class="pcbar"><div class="pcfill" data-pct="0.78"></div></div>
-          <div class="pcscore">78% &middot; Leeds</div>
-        </div>
-
-        <div class="pc pcwide rev">
-          <div class="pcglow"></div>
-          <div class="pcbadge">73</div>
-          <div class="pcnum">05 &middot; Dissertation</div>
-          <div class="ribbon">&#x1F3C6; First Class Grade</div>
-          <h3>Fake Review Detection - EN &amp; AR</h3>
-          <p>ML pipeline detecting fake e-commerce reviews in English <em>and</em> Arabic - using NLP, LLMs, and translation models to tackle a gap nobody&rsquo;s filled in Arabic-language research.</p>
-          <div class="pctags"><span>Python</span><span>NLP</span><span>LLMs</span><span>Arabic NLP</span><span>ML Pipeline</span></div>
-          <div class="pcbar"><div class="pcfill" data-pct="1"></div></div>
-          <div class="pcscore">73% &middot; 2026</div>
-        </div>
+                  </div>
 
       </div>
     </div>
@@ -250,12 +265,12 @@
       <div class="tl">
 
         <div class="tli rev">
-          <div class="tlidate">Jun 2025 - Now</div>
+          <div class="tlidate">Jun 2025 - Jun 2026</div>
           <div class="tlititle">Vice President - Saudi Society</div>
           <div class="tliorg">University of Leeds &middot; Leeds University Union</div>
           <ul class="tlpts">
             <li>Secured &pound;10,000+ across 5+ sponsorships</li>
-            <li>Leads a 20-person committee and drives major student events</li>
+            <li>Led a 20-person committee and ran 25+ student events</li>
           </ul>
         </div>
 
@@ -295,26 +310,24 @@
       <div class="egrid">
 
         <div class="ecard rev">
-          <!-- Logo src set by JS using window.LOGOS.leeds -->
-          <img class="eico-img" data-logo="leeds" alt="University of Leeds">
+          <div class="eico-img certmono">UoL</div>
           <div>
-            <div class="edate">Sep 2023 - Jul 2026</div>
+            <div class="edate">Sep 2023 - Jun 2026</div>
             <div class="edeg">BSc Computer Science with AI</div>
             <div class="eschool">University of Leeds, UK</div>
             <div class="emeta">
-              <span class="ebadge g">GPA 3.5 / 4.0</span>
-              <span class="ebadge c">Top 15%</span>
+              <span class="ebadge g">2:1</span>
+              <span class="ebadge c">First Class Dissertation</span>
             </div>
             <ul class="tlpts">
-              <li>Specialising in algorithms, data structures, AI &amp; NLP</li>
-              <li>Dissertation: Fake Review Detection in English &amp; Arabic using ML</li>
+              <li>Modules in AI, machine learning, intelligent systems &amp; robotics, and data mining</li>
+              <li>Dissertation: fake review detection in English &amp; Arabic, supervised by Prof. Eric Atwell</li>
             </ul>
           </div>
         </div>
 
         <div class="ecard rev">
-          <!-- Logo src set by JS using window.LOGOS.study -->
-          <img class="eico-img" data-logo="study" alt="Study Group" style="filter:none;opacity:1">
+          <div class="eico-img certmono">ISG</div>
           <div>
             <div class="edate">Sep 2022 - Jun 2023</div>
             <div class="edeg">International Foundation Year</div>
@@ -345,8 +358,37 @@
       <div class="certgrid">
 
         <div class="certcard rev">
-          <!-- Logo src set by JS using window.LOGOS.mckinsey -->
-          <img class="certlogo-img" data-logo="mckinsey" alt="McKinsey">
+          <div class="certlogo-img certmono">NV</div>
+          <div class="certbody">
+            <div class="certname">Rapid Application Development with LLMs</div>
+            <div class="certsub">NVIDIA Deep Learning Institute</div>
+            <div class="certdate">Dec 2026</div>
+          </div>
+          <div class="certscore">&#x2713;</div>
+        </div>
+
+        <div class="certcard rev">
+          <div class="certlogo-img certmono">UM</div>
+          <div class="certbody">
+            <div class="certname">Applied Machine Learning in Python</div>
+            <div class="certsub">University of Michigan</div>
+            <div class="certdate">Aug 2026</div>
+          </div>
+          <div class="certscore">97%</div>
+        </div>
+
+        <div class="certcard rev">
+          <div class="certlogo-img certmono">TA</div>
+          <div class="certbody">
+            <div class="certname">Deep Learning Using PyTorch</div>
+            <div class="certsub">Tuwaiq Academy</div>
+            <div class="certdate">Aug 2026</div>
+          </div>
+          <div class="certscore">&#x2713;</div>
+        </div>
+
+        <div class="certcard rev">
+          <div class="certlogo-img certmono">MC</div>
           <div class="certbody">
             <div class="certname">McKinsey Forward Programme</div>
             <div class="certsub">Leadership &amp; Digital Transformation</div>
@@ -356,8 +398,7 @@
         </div>
 
         <div class="certcard rev">
-          <!-- Logo src set by JS using window.LOGOS.umn -->
-          <img class="certlogo-img" data-logo="umn" alt="University of Minnesota">
+          <div class="certlogo-img certmono">UMN</div>
           <div class="certbody">
             <div class="certname">Lean Software Development</div>
             <div class="certsub">University of Minnesota</div>
@@ -378,7 +419,7 @@
       <div class="ctwrap">
         <div class="slbl rev" style="justify-content:center">Contact</div>
         <h2 class="stitle rev" style="margin-bottom:1.2rem">Let&rsquo;s talk.</h2>
-        <p class="rev">Open to internships, collabs, or just a good conversation. I reply fast.</p>
+        <p class="rev">Looking for AI and machine learning roles in Saudi Arabia or remote. Happy to talk.</p>
         <div class="clinks rev">
           <a href="mailto:rayd16165@gmail.com" class="clink">&#x2709; Email</a>
           <a href="https://linkedin.com/in/raed-alshammari-44b78325a" target="_blank" rel="noopener" class="clink">in LinkedIn</a>
@@ -394,23 +435,14 @@
   <!-- ── FOOTER ─────────────────────────────────────────── -->
   <footer>
     <div>&copy; 2026 <b>Raed Alshammari</b></div>
-    <div>UK &middot; KSA</div>
+    <div>Saudi Arabia</div>
   </footer>
 
   <!-- ── SCRIPTS ────────────────────────────────────────── -->
-  <!-- Order matters: logos.js already loaded in <head>     -->
   <script src="js/cursor.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/reveal.js"></script>
   <script src="js/hero.js"></script>
-
-  <!-- Inject logo src values from window.LOGOS -->
-  <script>
-    document.querySelectorAll('[data-logo]').forEach(function (img) {
-      var key = img.getAttribute('data-logo');
-      if (window.LOGOS && window.LOGOS[key]) img.src = window.LOGOS[key];
-    });
-  </script>
 
 </body>
 </html>

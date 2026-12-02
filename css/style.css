@@ -97,7 +97,7 @@ nav.on {
 }
 .hname {
   font-family: 'Syne', sans-serif; font-weight: 800;
-  font-size: clamp(4rem, 11vw, 9.5rem);
+  font-size: clamp(1.8rem, 7.6vw, 8rem);
   line-height: .92; letter-spacing: -.04em;
   color: #fff; opacity: 0; animation: up .8s .4s forwards;
 }
@@ -326,7 +326,7 @@ section { padding: 6rem 0; }
 .certcard:hover { border-color: rgba(255,215,0,.2); box-shadow: 0 16px 40px rgba(0,0,0,.4), 0 0 20px rgba(255,215,0,.07); }
 .certlogo-img { width: 90px; height: 56px; object-fit: contain; flex-shrink: 0; border-radius: 3px; }
 .certmono { display: flex; align-items: center; justify-content: center; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.3rem; letter-spacing: .04em; color: var(--gold); border: 1px solid rgba(255,215,0,.2); background: rgba(255,215,0,.03); }
-.certbody { flex: 1; }
+.certbody { flex: 1; min-width: 0; }
 .certname { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: .2rem; }
 .certsub { font-size: .82rem; color: var(--dim); font-weight: 300; margin-bottom: .4rem; }
 .certdate { font-family: 'Syne Mono', monospace; font-size: .65rem; color: var(--cyan); letter-spacing: .1em; }
@@ -381,3 +381,12 @@ footer b { color: var(--gold); font-weight: 400; }
   .srow { flex-wrap: wrap; }
 }
 .eico-img.certmono { filter: none; opacity: 1; font-size: .8rem; }
+@media (max-width: 480px) {
+  .certcard { padding: 1.4rem 1.2rem; gap: 1rem; }
+  .certlogo-img { width: 56px; height: 48px; }
+  .certmono { font-size: 1rem; }
+  .hi { padding: 2rem 1rem; }
+}
+@media (max-width: 900px) {
+  .certgrid { grid-template-columns: 1fr; }
+}
